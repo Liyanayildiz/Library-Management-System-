@@ -1,6 +1,5 @@
 # Library-Management-System-
-import sqlite3
-from datetime import datetime
+
 
 class VeritabanıYonetimi:
     def __init__(self, db_adi="kutuphane.db"):
